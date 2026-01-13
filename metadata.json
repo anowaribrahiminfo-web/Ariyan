@@ -1,0 +1,7 @@
+{
+  "name": "Ariyan's AI Buddy",
+  "description": "A friendly and joyful AI tutor for Ariyan that identifies objects using the camera and explains them in an encouraging way.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
